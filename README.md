@@ -1,21 +1,21 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=800000&height=240&section=header&text=Vishal%20Masule&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Software%20Developer&descSize=22&descAlignY=57&descColor=ffcccc" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ef0807&height=240&section=header&text=Vishal%20Masule&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Software%20Developer&descSize=22&descAlignY=57&descColor=ffcccc" width="100%"/>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=22&duration=2500&pause=600&color=800000&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Developer;Java+%7C+Spring+Boot+%7C+Python;AWS+%26+Oracle+Cloud+Certified;Docker+%7C+REST+APIs+%7C+Microservices;MCA+%40+SPIT+Mumbai;Open+to+Exciting+Opportunities!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=22&duration=2500&pause=600&color=ef0807&center=true&vCenter=true&width=700&lines=Full+Stack+Software+Developer;Java+%7C+Spring+Boot+%7C+Python;AWS+%26+Oracle+Cloud+Certified;Docker+%7C+REST+APIs+%7C+Microservices;MCA+%40+SPIT+Mumbai;Open+to+Exciting+Opportunities!" alt="Typing SVG" />
 
 <br/><br/>
 
-![Visitor Count](https://komarev.com/ghpvc/?username=Vishal648-pixel&style=for-the-badge&color=800000&label=PROFILE+VIEWS)
+![Visitor Count](https://komarev.com/ghpvc/?username=Vishal648-pixel&style=for-the-badge&color=ef0807&label=PROFILE+VIEWS)
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-vishal99.online-800000?style=for-the-badge)](https://www.vishal99.online/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-vishal99.online-ef0807?style=for-the-badge)](https://www.vishal99.online/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vishal-masule)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vishal648-pixel)
 [![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/vishal_masule)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishalmasule903@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-800000?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/vishal_masule/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-ef0807?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/vishal_masule/)
 
 </div>
 
@@ -157,7 +157,7 @@ Interests:
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/800000/Vishal648-pixel" alt="Vishal's Contribution Chart" width="100%"/>
+<img src="https://ghchart.rshah.org/ef0807/Vishal648-pixel" alt="Vishal's Contribution Chart" width="100%"/>
 
 </div>
 
@@ -198,7 +198,7 @@ Interests:
 <div align="center">
 
 <a href="https://www.vishal99.online/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Now-800000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Now-ef0807?style=for-the-badge" />
 </a>
 &nbsp;
 <a href="https://linkedin.com/in/vishal-masule">
@@ -215,4 +215,4 @@ Interests:
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=800000&height=130&section=footer&text=Let's+Build+Something+Great!&fontSize=22&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ef0807&height=130&section=footer&text=Let's+Build+Something+Great!&fontSize=22&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
