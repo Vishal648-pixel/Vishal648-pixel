@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=ff2a2a&height=280&section=header&text=Vishal%20Masule&fontSize=80&fontColor=ffffff&stroke=ffffff&strokeWidth=2&animation=fadeIn&fontAlignY=55&desc=Full%20Stack%20Software%20Developer&descSize=22&descAlignY=72&descColor=ffcccc" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ff2a2a&height=240&section=header&text=Vishal%20Masule&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Software%20Developer&descSize=22&descAlignY=57&descColor=ffffff" width="100%"/>
 
 <div align="center">
 
@@ -15,6 +15,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vishal648-pixel)
 [![Linktree](https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/vishal_masule)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vishalmasule903@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/vishal_masule/)
 
 </div>
 
@@ -140,6 +141,18 @@ Interests:
 
 ---
 
+## 🧩 LeetCode Stats
+
+<div align="center">
+
+<a href="https://leetcode.com/u/vishal_masule/">
+  <img src="https://leetcard.jacoblin.cool/vishal_masule?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="500"/>
+</a>
+
+</div>
+
+---
+
 ## 📈 Contribution Activity
 
 <div align="center">
@@ -148,59 +161,6 @@ Interests:
 
 </div>
 
-
 ---
 
 ## ☁️ Cloud Architecture
-
-<div align="center">
-
-| AWS Services | Oracle Cloud | DevOps |
-|:---:|:---:|:---:|
-| EC2 · S3 · Lambda | Compute · Networking | Docker · Git |
-| CloudFront · Route 53 | Object Storage | GitHub Actions |
-| CloudWatch · Cognito | **OCI Certified 🔶** | REST APIs · JWT |
-| SNS · DynamoDB | — | Agile · TDD |
-| **CLF-C02 Certified ☁️** | — | CI/CD Pipelines |
-
-</div>
-
----
-
-## 🎓 Education & Experience
-
-<div align="center">
-
-| | Degree / Role | Institution | Status |
-|:---:|:---|:---|:---:|
-| 🎓 | **MCA** — Master of Computer Applications | SPIT, Andheri, Mumbai | 📖 Pursuing |
-| 🎓 | **B.Sc Computer Science** | KV Pendharkar College, Dombivli | ✅ Completed |
-| 💼 | **AWS Cloud Trainee** — Magic Bus | 3-Month Industrial Training | ✅ Completed |
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.vishal99.online/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Now-ff2a2a?style=for-the-badge" />
-</a>
-&nbsp;
-<a href="https://linkedin.com/in/vishal-masule">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://linktr.ee/vishal_masule">
-  <img src="https://img.shields.io/badge/💼_Hire_Me-39E09B?style=for-the-badge&logo=linktree&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:vishalmasule903@gmail.com">
-  <img src="https://img.shields.io/badge/📧_Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=ff2a2a&height=130&section=footer&text=Let's+Build+Something+Great!&fontSize=22&fontColor=ffffff&animation=twinkling&fontAlignY=70" width="100%"/>
